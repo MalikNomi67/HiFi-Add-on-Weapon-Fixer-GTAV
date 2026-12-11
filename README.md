@@ -1,9 +1,9 @@
-# GTA5 HiFi Weapon Fixer
+# HiFi Add-on Weapon Fixer GTA V
 
 **Advanced GTA V & FiveM Weapon Resource Utility**  
 Developed by **HiFi GAMING STAR**
 
-GTA5 HiFi Weapon Fixer is a Windows desktop application designed to inspect, repair, process, and prepare custom weapon resources for FiveM servers and GTA V Story Mode DLC workflows.
+HiFi Add-on Weapon Fixer GTA V is a Windows desktop application designed to inspect, repair, process, and prepare custom weapon resources for FiveM servers and GTA V Story Mode DLC workflows.
 
 The application provides two dedicated processing modes in one interface, helping users handle weapon metadata, resource configuration, generated snippets, and output packaging through a guided workflow.
 
@@ -46,11 +46,11 @@ The application provides two dedicated processing modes in one interface, helpin
 ## Installation
 
 1. Open the official GitHub Releases page:  
-   `https://github.com/[GITHUB_USERNAME]/GTA5-HiFi-Weapon-Fixer/releases`
+   `https://github.com/MalikNomi67/HiFi-Add-on-Weapon-Fixer-GTAV/releases`
 2. Download the latest Windows installer.
 3. Run the downloaded setup file.
 4. Follow the installation wizard.
-5. Launch GTA5 HiFi Weapon Fixer from the installed application shortcut.
+5. Launch HiFi Add-on Weapon Fixer GTA V from the installed application shortcut.
 
 Replace `[GITHUB_USERNAME]` with the actual GitHub username before publishing.
 
@@ -58,7 +58,7 @@ The exact supported Windows version, .NET runtime requirements, installer filena
 
 ## Basic Usage
 
-1. Launch GTA5 HiFi Weapon Fixer.
+1. Launch HiFi Add-on Weapon Fixer GTA V.
 2. Select the target workflow: FiveM Server Mode or GTA V Story Mode (DLC).
 3. Select or drag and drop the input weapon resource folder.
 4. Choose an output directory.
@@ -97,7 +97,7 @@ This is a Windows desktop application. Exact supported Windows versions and runt
 ## Releases and Downloads
 
 Download the latest installer from:  
-`https://github.com/[GITHUB_USERNAME]/GTA5-HiFi-Weapon-Fixer/releases`
+`https://github.com/MalikNomi67/HiFi-Add-on-Weapon-Fixer-GTAV/releases`
 
 For safety, download release files only from the official repository.
 
@@ -112,7 +112,7 @@ Do not upload private server data, personal information, or proprietary files in
 
 ## Disclaimer
 
-GTA5 HiFi Weapon Fixer is an independent community utility. It is not affiliated with, endorsed by, sponsored by, or officially connected to Rockstar Games, Take-Two Interactive, Cfx.re, FiveM, or their respective partners.
+HiFi Add-on Weapon Fixer GTA V is an independent community utility. It is not affiliated with, endorsed by, sponsored by, or officially connected to Rockstar Games, Take-Two Interactive, Cfx.re, FiveM, or their respective partners.
 
 Grand Theft Auto, GTA V, FiveM, and other referenced names and trademarks belong to their respective owners.
 
@@ -127,4 +127,4 @@ Unless explicitly stated otherwise, all rights are reserved. Public access to th
 ---
 
 **Developed by HiFi GAMING STAR**  
-YouTube: https://www.youtube.com/@hifigamingstar
+https://www.youtube.com/@hifigamingstar?sub_confirmation=1
