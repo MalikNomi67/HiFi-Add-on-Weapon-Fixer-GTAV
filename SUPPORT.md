@@ -1,6 +1,6 @@
 # Support
 
-Thank you for using GTA5 HiFi Weapon Fixer.
+Thank you for using HiFi Add-on Weapon Fixer GTA V.
 
 ## Before Requesting Support
 1. Confirm that you are using the latest stable release.
@@ -34,10 +34,10 @@ Explain:
 ## Official Links
 
 GitHub Repository:  
-https://github.com/MalikNomi67/GTA5-HiFi-Weapon-Fixer
+https://github.com/MalikNomi67/HiFi-Add-on-Weapon-Fixer-GTAV
 
 GitHub Releases:  
-https://github.com/MalikNomi67/GTA5-HiFi-Weapon-Fixer/releases
+https://github.com/MalikNomi67/HiFi-Add-on-Weapon-Fixer-GTAV/releases
 
 YouTube:  
 https://www.youtube.com/@hifigamingstar?sub_confirmation=1
