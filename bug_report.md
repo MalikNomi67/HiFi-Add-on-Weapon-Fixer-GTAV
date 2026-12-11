@@ -1,6 +1,6 @@
 ---
 name: Bug Report
-about: Report a problem with GTA5 HiFi Weapon Fixer
+about: Report a problem with HiFi Add-on Weapon Fixer GTA V
 title: "[BUG] "
 labels: bug
 assignees: ""
