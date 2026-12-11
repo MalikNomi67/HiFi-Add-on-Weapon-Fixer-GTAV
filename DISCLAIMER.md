@@ -1,6 +1,6 @@
 # Disclaimer
 
-GTA5 HiFi Weapon Fixer is an independent software utility developed by HiFi GAMING STAR.
+HiFi Add-on Weapon Fixer GTA V is an independent software utility developed by HiFi GAMING STAR.
 
 This application is not affiliated with, endorsed by, sponsored by, or officially connected to Rockstar Games, Take-Two Interactive, Cfx.re, FiveM, or any of their subsidiaries or partners.
 
